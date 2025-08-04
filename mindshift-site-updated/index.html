@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindShift – Cambia il tuo mindset</title>
+    <!-- Import Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js for 3D animation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <header class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content">
+            <h1>Benvenuto in <span class="gradient-text">MindShift</span></h1>
+            <p class="subtagline">Riconosci queste abitudini? È il momento di cambiare rotta!</p>
+        </div>
+    </header>
+
+    <!-- Habits section -->
+    <section class="habits-section">
+        <h2 class="section-title">Riconosci queste abitudini?</h2>
+        <div class="habits-slider">
+            <div class="habit-item">
+                <img src="images/scrolling.png" alt="scrolling"/>
+                <p>Scrollare all'infinito?</p>
+            </div>
+            <div class="habit-item">
+                <img src="images/binge-watching.png" alt="binge watching"/>
+                <p>Serie infinite?</p>
+            </div>
+            <div class="habit-item">
+                <img src="images/sunbathing.png" alt="sunbathing"/>
+                <p>Sdraio e social?</p>
+            </div>
+            <div class="habit-item">
+                <img src="images/listening-music.png" alt="listening music"/>
+                <p>Musica senza senso?</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product section -->
+    <section class="product-section">
+        <div class="product-content">
+            <h2>Cambia il tuo mindset</h2>
+            <p>Scopri come liberarti dalle abitudini che ti trattengono. Un e‑book di 50 pagine che ti guida passo passo verso una vita più consapevole.</p>
+            <ul class="benefits">
+                <li>🌱 Tecniche concrete per migliorare la tua produttività</li>
+                <li>🧘‍♂️ Esercizi pratici per allenare la mente</li>
+                <li>🔥 Storie motivazionali per ispirarti ogni giorno</li>
+            </ul>
+            <div class="pricing">
+                <span class="old-price">€19,99</span>
+                <span class="new-price">€8,97</span>
+            </div>
+            <div class="countdown" id="countdown">
+                <span class="label">Offerta limitata!</span>
+                <span class="time" id="timer">05:00</span>
+            </div>
+            <!-- Integrazione PayPal: sostituire YOUR_PAYPAL_EMAIL con il tuo account PayPal -->
+            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="paypal-form">
+                <input type="hidden" name="cmd" value="_xclick">
+                <input type="hidden" name="business" value="YOUR_PAYPAL_EMAIL">
+                <input type="hidden" name="item_name" value="E‑book MindShift">
+                <input type="hidden" name="amount" value="8.97">
+                <input type="hidden" name="currency_code" value="EUR">
+                <!-- Return page after successful payment -->
+                <input type="hidden" name="return" value="thankyou.html">
+                <!-- Cancel return -->
+                <input type="hidden" name="cancel_return" value="index.html">
+                <input type="submit" value="Acquista ora" class="btn buy-btn">
+            </form>
+        </div>
+    </section>
+
+    <!-- Testimonials section -->
+    <section class="testimonials-section">
+        <h2 class="section-title">Testimonianze</h2>
+        <div class="testimonials-container">
+            <div class="testimonial">
+                <p class="quote">“Questo libro mi ha aperto gli occhi. Ogni pagina mi ha spinto a riflettere su chi sono e su chi voglio diventare.”</p>
+                <p class="author">– Luca, 21 anni</p>
+            </div>
+            <div class="testimonial">
+                <p class="quote">“Non avevo mai letto qualcosa di così pratico e motivante. Ho iniziato ad applicare i consigli e ho già visto i primi risultati.”</p>
+                <p class="author">– Giulia, 25 anni</p>
+            </div>
+            <div class="testimonial">
+                <p class="quote">“Le storie all’interno mi hanno fatto commuovere. È come avere un coach personale che ti parla con il cuore.”</p>
+                <p class="author">– Marco, 19 anni</p>
+            </div>
+            <div class="testimonial">
+                <p class="quote">“Pensavo fosse il solito manuale, invece è un viaggio che ti scuote. Consigliatissimo!”</p>
+                <p class="author">– Sara, 23 anni</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 MindShift. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
